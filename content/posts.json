@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-10T03:09:36.258Z",
+  "updatedAt": "2026-12-10T22:52:32.737Z",
   "source": "instagram_graph_api",
   "posts": [
+    {
+      "id": "18649694140014581",
+      "caption": "@avirex_jp \n#avirex",
+      "mediaType": "CAROUSEL_ALBUM",
+      "mediaUrl": "./content/ig/18649694140014581.jpg",
+      "permalink": "https://www.instagram.com/p/DgwNyzrGpxI/",
+      "timestamp": "2026-12-10T03:43:23+0000"
+    },
     {
       "id": "18124395214960073",
       "caption": "@ryaw_ @beams_mens_casual @beams_official @futurearchive_beams",
@@ -185,14 +193,6 @@
       "mediaUrl": "./content/ig/18567333991007869.jpg",
       "permalink": "https://www.instagram.com/p/DVNzxWTETbW/",
       "timestamp": "2026-02-26T09:16:31+0000"
-    },
-    {
-      "id": "18059268692351722",
-      "caption": "❤❤❤\n.\n.\n.\n.\n.\n\nBrand @ronhermanjp @merlettenyc_jp\n\n#ronhermankids #merlette",
-      "mediaType": "CAROUSEL_ALBUM",
-      "mediaUrl": "./content/ig/18059268692351722.jpg",
-      "permalink": "https://www.instagram.com/p/DVLMJfJkS4e/",
-      "timestamp": "2026-02-25T08:51:46+0000"
     }
   ]
 }
